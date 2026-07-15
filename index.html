@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ali — Computer Engineering, UC Irvine</title>
+<meta name="description" content="Portfolio of Ali, incoming Computer Engineering transfer student at UC Irvine — embedded systems, software, and hardware projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+<nav class="site-nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="nav-logo" data-internal><span class="dot"></span>ALI / CPE</a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html" data-page="home" data-internal>Home</a></li>
+      <li><a href="about.html" data-page="about" data-internal>About</a></li>
+      <li><a href="projects.html" data-page="projects" data-internal>Projects</a></li>
+      <li><a href="skills.html" data-page="skills" data-internal>Skills</a></li>
+      <li><a href="contact.html" data-page="contact" data-internal>Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">// Incoming Transfer, UC Irvine — Fall 2026</span>
+      <h1>Building where <span class="accent">circuits</span><br>meet <span class="accent">code</span>.</h1>
+      <p class="lead">I'm Ali — a Computer Engineering transfer student at UC Irvine's Henry Samueli School of Engineering. I like taking things apart, wiring them back together, and writing the logic that makes them do something interesting.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="projects.html" data-internal>View Projects</a>
+        <a class="btn btn-ghost" href="contact.html" data-internal>Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="trace-wrap" aria-hidden="true">
+      <svg viewBox="0 0 400 400" fill="none">
+        <path class="trace-path" d="M40 340 L40 220 L110 220 L110 140 L200 140 L200 60 L340 60" stroke-width="2"/>
+        <path class="trace-path blue" d="M40 340 L180 340 L180 260 L280 260 L280 320 L360 320" stroke-width="2"/>
+        <circle class="trace-node" cx="40" cy="340" r="6" style="animation-delay:0.4s"/>
+        <circle class="trace-node" cx="110" cy="220" r="6" style="animation-delay:1.1s"/>
+        <circle class="trace-node" cx="200" cy="140" r="6" style="animation-delay:1.8s"/>
+        <circle class="trace-node" cx="340" cy="60" r="6" style="animation-delay:2.9s"/>
+        <circle class="trace-node" cx="180" cy="340" r="6" style="animation-delay:1.2s"/>
+        <circle class="trace-node" cx="280" cy="260" r="6" style="animation-delay:2.0s"/>
+        <circle class="trace-node" cx="360" cy="320" r="6" style="animation-delay:3.0s"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span class="bar"></span>Scroll</div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Snapshot</span>
+      <h2>From community college labs to UCI's engineering floor.</h2>
+    </div>
+
+    <div class="grid-3">
+      <div class="card reveal">
+        <div class="meta">Path</div>
+        <h3>Transfer Student</h3>
+        <p>A.S. for Transfer in Computer Science from Norco College, with coursework across Norco, West Valley, Pasadena City, and Ohlone.</p>
+      </div>
+      <div class="card reveal reveal-delay-1">
+        <div class="meta">Destination</div>
+        <h3>UC Irvine, CpE</h3>
+        <p>Admitted to the Computer Engineering B.S. program in the Henry Samueli School of Engineering, starting Fall 2026.</p>
+      </div>
+      <div class="card reveal reveal-delay-2">
+        <div class="meta">Hands-on</div>
+        <h3>Hardware + Code</h3>
+        <p>Building embedded projects on Arduino and shipping small web projects — I like closing the loop between physical and digital.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Featured Build</span>
+      <h2>Reflex Trainer — an Arduino reaction-time game.</h2>
+    </div>
+    <div class="grid-2">
+      <div class="card reveal">
+        <div class="tag-row">
+          <span class="tag">C++</span>
+          <span class="tag">Arduino</span>
+          <span class="tag">LiquidCrystal</span>
+        </div>
+        <h3>Reaction time, measured in milliseconds</h3>
+        <p>A button-and-LED reflex game that clocks reaction times through the Serial Monitor, later expanded with an LCD readout, a buzzer, and a comparison feature that benchmarks your reflexes against F1 driver start-line reaction times.</p>
+        <div class="links">
+          <a href="projects.html" data-internal>See full write-up →</a>
+        </div>
+      </div>
+      <div class="card reveal reveal-delay-1">
+        <div class="tag-row">
+          <span class="tag">Debugging</span>
+        </div>
+        <h3>What it took</h3>
+        <p>Getting there meant working through a floating input pin, a mis-wired button, and a stray wire shorting the circuit — the kind of debugging that teaches you more about hardware than any tutorial does.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© 2026 Ali — Computer Engineering, UC Irvine</span>
+    <a href="contact.html" data-internal>Say hello →</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

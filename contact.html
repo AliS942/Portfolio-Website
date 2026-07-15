@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Ali</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+
+<nav class="site-nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="nav-logo" data-internal><span class="dot"></span>ALI / CPE</a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html" data-page="home" data-internal>Home</a></li>
+      <li><a href="about.html" data-page="about" data-internal>About</a></li>
+      <li><a href="projects.html" data-page="projects" data-internal>Projects</a></li>
+      <li><a href="skills.html" data-page="skills" data-internal>Skills</a></li>
+      <li><a href="contact.html" data-page="contact" data-internal>Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="contact-hero">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <span class="eyebrow">Contact</span>
+      <h2 style="margin-top:14px; font-size:clamp(1.8rem,3.6vw,2.6rem);">Let's talk shop.</h2>
+      <p class="text-dim" style="margin-top:16px; max-width:48ch;">Whether it's a project, an internship, or just comparing notes on Arduino builds — reach out.</p>
+
+      <div class="contact-links">
+        <a class="contact-link" href="mailto:your.email@example.com">
+          Email <span class="arrow">→</span>
+        </a>
+        <a class="contact-link" href="https://github.com/yourusername" target="_blank" rel="noopener">
+          GitHub <span class="arrow">→</span>
+        </a>
+        <a class="contact-link" href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener">
+          LinkedIn <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="reveal reveal-delay-1">
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('This form is a visual placeholder — connect it to a form service like Formspree, or your own backend, to actually receive messages.');">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="What's on your mind?" required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit" style="align-self:flex-start;">Send Message</button>
+        <p class="form-note">Placeholder form — wire it up to Formspree, EmailJS, or a backend before it actually sends anything.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© 2026 Ali — Computer Engineering, UC Irvine</span>
+    <a href="index.html" data-internal>Back to home →</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

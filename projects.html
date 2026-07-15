@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Ali</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="projects">
+
+<nav class="site-nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="nav-logo" data-internal><span class="dot"></span>ALI / CPE</a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html" data-page="home" data-internal>Home</a></li>
+      <li><a href="about.html" data-page="about" data-internal>About</a></li>
+      <li><a href="projects.html" data-page="projects" data-internal>Projects</a></li>
+      <li><a href="skills.html" data-page="skills" data-internal>Skills</a></li>
+      <li><a href="contact.html" data-page="contact" data-internal>Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section style="padding-top:160px;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Projects</span>
+      <h2>A few things I've built.</h2>
+      <p class="text-dim" style="margin-top:14px;">Mostly hardware-adjacent, with some web work mixed in. Swap in more of your own projects as you build them.</p>
+    </div>
+
+    <div class="grid-2">
+
+      <div class="card reveal">
+        <div class="meta">Embedded Systems · Arduino</div>
+        <h3>Reflex Trainer</h3>
+        <div class="tag-row">
+          <span class="tag">C++</span>
+          <span class="tag">Arduino</span>
+          <span class="tag">LiquidCrystal</span>
+          <span class="tag">tone()</span>
+        </div>
+        <p>A reaction-time game built around a button and an LED, timed through the Serial Monitor. I expanded it with an LCD screen and a buzzer for feedback, then added a feature that compares your reaction time against real F1 drivers' start-line reflexes.</p>
+        <p style="margin-top:14px; font-size:13.5px;">Debugged a floating input pin, a mis-wired button, and a stray wire that was shorting the circuit — the fixes taught me more than the build itself did.</p>
+      </div>
+
+      <div class="card reveal reveal-delay-1">
+        <div class="meta">Client Web Build</div>
+        <h3>GMA Logistics — Company Site</h3>
+        <div class="tag-row">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">SVG</span>
+        </div>
+        <p>A single-page site for a trucking and logistics company based in Eastvale, CA. Built around a navy-and-blue palette with an animated SVG map showing U.S. coverage, plus a quote-request modal for lead capture.</p>
+      </div>
+
+      <div class="card reveal">
+        <div class="meta">Personal Rig</div>
+        <h3>Dev &amp; Build Workstation</h3>
+        <div class="tag-row">
+          <span class="tag">Ryzen 9 7900X</span>
+          <span class="tag">RTX 4080 Super</span>
+        </div>
+        <p>My home desktop, built to handle everything from CAD and circuit simulation to gaming — it stays home base while I'm dorming at UCI, for whenever I need real horsepower for a project.</p>
+      </div>
+
+      <div class="card reveal reveal-delay-1">
+        <div class="meta">In Progress</div>
+        <h3>Next build</h3>
+        <p class="text-dim">This spot is for whatever you build next at UCI — a class project, a hackathon entry, or something from EECS 31, 50, or 70B/LB. Replace this card once it's ready.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© 2026 Ali — Computer Engineering, UC Irvine</span>
+    <a href="contact.html" data-internal>Say hello →</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
